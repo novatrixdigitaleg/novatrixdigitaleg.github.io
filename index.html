@@ -10,7 +10,7 @@
 <meta property="og:title" content="Novatrix Digital | كل اشتراكاتك الرقمية في مكان واحد">
 <meta property="og:description" content="CapCut Pro وChatGPT وGoogle AI Pro وCanva بأسعار بالجنيه المصري، تفعيل سريع وضمان لآخر يوم في المدة.">
 <meta name="theme-color" content="#0B0B2A">
-<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
@@ -111,7 +111,7 @@ body{margin:0;background:#F5F6FF}a{color:#6D28D9;text-decoration:none}a:hover{co
 <path class="nvx-sw" d="M14 76 C 40 90, 82 72, 104 28" fill="none" stroke="url(#nvSwB)" stroke-width="4" stroke-linecap="round"></path>
 <path class="nvx-star" d="M106 6 L108 12 L114 14 L108 16 L106 22 L104 16 L98 14 L104 12 Z" fill="#7DD3FC"></path>
 </svg></div></div>
-<button type="button" onClick="{{openCapcut}}" aria-label="CapCut Pro" class="nvx-orb" style="position: absolute; top: 3%; right: 12%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(56,189,248,.75); animation-delay: -0.5s"><img src="img/capcut.png" alt="" style="width: 100%; height: 100%; display: block"></button><button type="button" onClick="{{openChatgpt}}" aria-label="ChatGPT" class="nvx-orb" style="position: absolute; top: 14%; left: 2%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(16,185,129,.75); animation-delay: -2s"><img src="img/chatgpt.png" alt="" style="width: 100%; height: 100%; display: block"></button><button type="button" onClick="{{openGemini}}" aria-label="Google AI Pro" class="nvx-orb" style="position: absolute; bottom: 12%; right: 0%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(99,102,241,.75); animation-delay: -3.2s"><img src="img/gemini.png" alt="" style="width: 100%; height: 100%; display: block"></button><button type="button" onClick="{{openCanva}}" aria-label="Canva" class="nvx-orb" style="position: absolute; bottom: 2%; left: 14%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(124,58,237,.75); animation-delay: -1.4s"><img src="img/canva.png" alt="" style="width: 100%; height: 100%; display: block"></button>
+<button type="button" onClick="{{openCapcut}}" aria-label="CapCut Pro" class="nvx-orb" style="position: absolute; top: 3%; right: 12%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(56,189,248,.75); animation-delay: -0.5s"><img src="capcut.png" alt="" style="width: 100%; height: 100%; display: block"></button><button type="button" onClick="{{openChatgpt}}" aria-label="ChatGPT" class="nvx-orb" style="position: absolute; top: 14%; left: 2%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(16,185,129,.75); animation-delay: -2s"><img src="chatgpt.png" alt="" style="width: 100%; height: 100%; display: block"></button><button type="button" onClick="{{openGemini}}" aria-label="Google AI Pro" class="nvx-orb" style="position: absolute; bottom: 12%; right: 0%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(99,102,241,.75); animation-delay: -3.2s"><img src="gemini.png" alt="" style="width: 100%; height: 100%; display: block"></button><button type="button" onClick="{{openCanva}}" aria-label="Canva" class="nvx-orb" style="position: absolute; bottom: 2%; left: 14%; width: 80px; height: 80px; padding: 0; border: 0; border-radius: 23px; overflow: hidden; background: #FFFFFF; cursor: pointer; box-shadow: 0 0 0 5px rgba(255,255,255,.08), 0 16px 36px -6px rgba(124,58,237,.75); animation-delay: -1.4s"><img src="canva.png" alt="" style="width: 100%; height: 100%; display: block"></button>
 </div>
 </div>
 </div>
@@ -377,7 +377,7 @@ class Component extends DCLogic {
     const WA = 'https://wa.me/201035002735';
     const sel = Object.assign({ capcut: 4, chatgpt: 0, gemini: 2, canva: 1 }, (this.state && this.state.sel) || {});
     const data = [
-      { id: 'capcut', tint: 'linear-gradient(160deg,#E2F4FF,#EFEAFF)', img: 'img/capcut.png', name: 'CapCut Pro', initial: 'Cc', glow: '#7DD3FC', glowSoft: 'rgba(56,189,248,.55)', icon: 'M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z M4 9l1.4-4.4 14.2 3.4 M8.6 5.6l2 3.6 M13.3 6.7l2 3.3 M10.5 12.5v4.5l3.8-2.25z',
+      { id: 'capcut', tint: 'linear-gradient(160deg,#E2F4FF,#EFEAFF)', img: 'capcut.png', name: 'CapCut Pro', initial: 'Cc', glow: '#7DD3FC', glowSoft: 'rgba(56,189,248,.55)', icon: 'M4 9h16v10a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z M4 9l1.4-4.4 14.2 3.4 M8.6 5.6l2 3.6 M13.3 6.7l2 3.3 M10.5 12.5v4.5l3.8-2.25z',
         tag: 'مونتاج احترافي للريلز والفيديوهات في وقت أقل.',
         perks: ['اختار بين حساب خاص جاهز أو تفعيل على حسابك الشخصي', 'باقات شهرية فيها 1600 كريدت', 'باقات من أسبوع لحد سنة', 'ضمان كامل لآخر يوم في المدة', 'دعم فني على واتساب طول مدة الاشتراك'],
         activation: [
@@ -393,7 +393,7 @@ class Component extends DCLogic {
           { label: '7 شهور – حساب خاص جاهز', note: 'يعني حوالي 100 ج في الشهر', price: 699, badge: 'الأوفر', save: 'وفّر 694 ج' },
           { label: 'سنة – حساب خاص جاهز', note: 'يعني 100 ج في الشهر', price: 1200, badge: 'أطول مدة', save: 'وفّر 1188 ج' }
         ] },
-      { id: 'chatgpt', tint: 'linear-gradient(160deg,#DFF8EE,#EAF2FF)', img: 'img/chatgpt.png', name: 'ChatGPT', initial: 'AI', glow: '#6EE7B7', glowSoft: 'rgba(16,185,129,.55)', icon: 'M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5z M12 7.8l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z',
+      { id: 'chatgpt', tint: 'linear-gradient(160deg,#DFF8EE,#EAF2FF)', img: 'chatgpt.png', name: 'ChatGPT', initial: 'AI', glow: '#6EE7B7', glowSoft: 'rgba(16,185,129,.55)', icon: 'M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.3A8 8 0 1 1 20 11.5z M12 7.8l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z',
         tag: 'للكتابة والأفكار والبحث والمساعدة في شغلك ودراستك.',
         perks: ['حساب خاص ليك لوحدك', 'الحساب متجرّب ومفيهوش أخطاء في الباسورد أو الـ2FA', 'استرداد حسب الأيام اللي فاضلة لو الحساب وقف', 'دعم فني على واتساب طول مدة الاشتراك'],
         activation: [
@@ -408,7 +408,7 @@ class Component extends DCLogic {
           'اقرأ سياسة OpenAI الجديدة قبل ما تدخل.',
           'لو الحساب وقف: الاسترداد = (السعر ÷ 20) × (20 − عدد الأيام اللي استخدمتها).'
         ] },
-      { id: 'gemini', tint: 'linear-gradient(160deg,#E4EAFF,#F3E9FF)', img: 'img/gemini.png', name: 'Google AI Pro', initial: 'G', glow: '#A5B4FC', glowSoft: 'rgba(99,102,241,.6)', icon: 'M7 18.5h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.1 10.4 4 4 0 0 0 7 18.5z M12 10.8l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z',
+      { id: 'gemini', tint: 'linear-gradient(160deg,#E4EAFF,#F3E9FF)', img: 'gemini.png', name: 'Google AI Pro', initial: 'G', glow: '#A5B4FC', glowSoft: 'rgba(99,102,241,.6)', icon: 'M7 18.5h10a4 4 0 0 0 .7-7.9A6 6 0 0 0 6.1 10.4 4 4 0 0 0 7 18.5z M12 10.8l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z',
         tag: 'Gemini Pro كامل ومعاه مساحة تخزين ضخمة على Google One.',
         perks: ['Gemini Pro كامل', '5 تيرا مساحة على Google One', 'ضمان كامل طول الشهر', 'دعم فني على واتساب طول مدة الاشتراك'],
         activation: [
@@ -420,7 +420,7 @@ class Component extends DCLogic {
           { label: '3 شهور', note: 'يعني 150 ج في الشهر', price: 450, save: 'وفّر 600 ج' },
           { label: '6 شهور', note: 'يعني حوالي 83 ج في الشهر', price: 500, badge: 'الأوفر', save: 'وفّر 1600 ج' }
         ] },
-      { id: 'canva', tint: 'linear-gradient(160deg,#ECE5FF,#E0F0FF)', img: 'img/canva.png', name: 'Canva', initial: 'Cv', glow: '#D8B4FE', glowSoft: 'rgba(124,58,237,.55)', icon: 'M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5C21 6.6 17 3 12 3z M7.5 12h.01 M9.5 7.8h.01 M14.5 7.8h.01 M17 11h.01',
+      { id: 'canva', tint: 'linear-gradient(160deg,#ECE5FF,#E0F0FF)', img: 'canva.png', name: 'Canva', initial: 'Cv', glow: '#D8B4FE', glowSoft: 'rgba(124,58,237,.55)', icon: 'M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5C21 6.6 17 3 12 3z M7.5 12h.01 M9.5 7.8h.01 M14.5 7.8h.01 M17 11h.01',
         tag: 'تصميمات وبوستات وقوالب جاهزة لبيزنسك وصفحتك.',
         perks: ['اشتراك Canva Student', 'سنة أو 3 سنين', 'دعم فني على واتساب طول مدة الاشتراك'],
         activation: [
